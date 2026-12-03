@@ -1,0 +1,28 @@
+.contenedor-inicial{ 
+    display: flex;
+    flex-direction: column;;
+    gap: 20px;
+    justify-content: space-between;
+    ;
+}
+
+.contenedor-logo{
+    flex-direction: row;
+    align-items: center;
+    margin: 4px;
+}
+
+.img-logo{
+    width: 150px;
+
+}
+
+
+.contenedor-menu{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+
+}
+
+
